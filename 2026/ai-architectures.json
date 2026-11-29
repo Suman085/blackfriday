@@ -1,0 +1,14 @@
+{
+  "name": "AI Architectures",
+  "url": "https://ai-architectures.com/pricing",
+  "description": "AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging, in the browser",
+  "category": "design",
+  "platforms": ["web"],
+  "deal": "35% off Starter yearly, no code needed",
+  "pricing": "subscription",
+  "price": { "regular": 228, "sale": 149, "currency": "USD" },
+  "discount": 35,
+  "startDate": "2026-11-24",
+  "endDate": "2026-12-01",
+  "icon": "https://ai-architectures.com/apple-touch-icon.png"
+}
